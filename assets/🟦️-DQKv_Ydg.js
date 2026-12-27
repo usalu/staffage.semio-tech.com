@@ -1,0 +1,1 @@
+const o=$=>$==="realistic"?"":`.${$}`,e=($,a,s)=>`${$}.${a}${o(s)}.glb`,l=($,a,s)=>`${$}.${a}.clip${o(s)}.glb`,m=($,a,s,c)=>`${$}.${s}.${a}${o(c)}.json`,n=($,a,s,c,t)=>`${$}.${a}.s${s}.${c}${o(t)}.fbx`,b=($,a)=>`${$}${o(a)}.zip`;export{l as a,n as f,e as g,m,b as z};
