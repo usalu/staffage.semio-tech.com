@@ -1,1 +1,0 @@
-const l=$=>$==="realistic"?"":`.${$}`,o=($,s,a)=>`${$}.${s}${l(a)}.glb`,c=($,s,a)=>`${$}.${s}.clip${l(a)}.glb`,e=($,s,a,b)=>`${$}.${a}.${s}${l(b)}.json`,g=($,s,a,b,i)=>`${$}.${s}.s${a}.${b}${l(i)}.fbx`,n=($,s)=>`${$}${l(s)}.zip`;export{c as a,g as f,o as g,e as m,n as z};
